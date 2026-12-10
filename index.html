@@ -3,78 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b0907">
+<meta name="theme-color" content="#0a0806">
 <title>Testa Felice</title>
 <style>
-:root{--gold:#e2b04a;--gold-deep:#b8882d;--ink:#0b0907;--paper:#f4ead2}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;background:var(--ink)}
-body{min-height:100vh;min-height:100svh;color:var(--paper);font:500 17px/1.3 "Helvetica Neue",Arial,system-ui,sans-serif;
- background:linear-gradient(rgba(8,6,4,.25),rgba(8,6,4,.55)),url(sfondo.jpg) 28% 50%/cover no-repeat fixed}
-.wrap{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
- padding:max(10vh,env(safe-area-inset-top)) 22px max(28px,env(safe-area-inset-bottom))}
-.brand{text-align:center;margin-bottom:26px}
-.brand small{display:block;letter-spacing:.42em;font-size:12px;color:var(--gold);text-transform:uppercase;padding-left:.42em}
-.brand h1{margin:6px 0 0;font:700 clamp(34px,10vw,46px)/1.05 Georgia,"Times New Roman",serif;letter-spacing:.06em;text-transform:uppercase;
- background:linear-gradient(180deg,#f7dc8e,#c9962f 60%,#8f6a1c);-webkit-background-clip:text;background-clip:text;color:transparent}
-.brand i{display:block;width:64px;height:2px;margin:14px auto 0;background:var(--gold)}
-.links{width:100%;max-width:380px;display:grid;gap:12px;padding:0;margin:0;list-style:none}
-.links a,.links button{width:100%;display:flex;align-items:center;gap:14px;min-height:56px;padding:0 20px;font:inherit;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
- color:var(--paper);text-decoration:none;text-align:left;cursor:pointer;
- background:rgba(14,11,8,.62);border:1px solid rgba(226,176,74,.7);border-radius:14px;
- -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .15s,transform .15s}
-.links a:hover,.links button:hover,.links a:focus-visible,.links button:focus-visible{background:rgba(226,176,74,.22);outline:none}
-.links a:active,.links button:active{transform:scale(.98)}
-.links svg{flex:none;width:24px;height:24px;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.links .main{background:linear-gradient(180deg,#e9bd5c,#b8882d);color:#17110a;border-color:transparent}
-.links .main svg{stroke:#17110a}
-.links .main:hover,.links .main:focus-visible{background:linear-gradient(180deg,#f2cb78,#c4943a)}
-[hidden]{display:none!important}
-.modal{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:flex-start;padding:20px;background:rgba(0,0,0,.78)}
-.sheet{width:100%;max-width:340px;background:#14100b;border:1px solid var(--gold-deep);border-radius:20px;padding:22px;text-align:center}
-.sheet h2{margin:0 0 4px;font:700 20px Georgia,serif;letter-spacing:.08em;color:var(--gold);text-transform:uppercase}
-.sheet p{margin:0 0 14px;color:#cdbf9f;font-size:15px}
-.sheet img{display:block;width:100%;height:auto;background:#fff;border-radius:12px;padding:10px}
-.sheet button{margin-top:16px;width:100%;min-height:48px;border-radius:12px;border:1px solid var(--gold);background:transparent;color:var(--paper);font:inherit;font-weight:700;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+html,body{margin:0;background:#0a0806}
+body{min-height:100vh;display:flex;justify-content:center}
+.page{position:relative;width:100%;max-width:560px;line-height:0}
+.page>img{display:block;width:100%;height:auto;-webkit-user-select:none;user-select:none}
+.hit{position:absolute;display:block;border-radius:22px;background:transparent;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:rgba(226,176,74,.25)}
+.hit:active,.hit:focus-visible{background:rgba(226,176,74,.18);outline:2px solid #e2b04a}
+.b-app{left:12.94%;width:74.71%;top:32.32%;height:6.49%}
+.b-sito{left:12.94%;width:74.71%;top:40.65%;height:6.49%}
+.b-ig{left:12.94%;width:74.71%;top:48.97%;height:6.49%}
+.b-tt{left:12.94%;width:74.71%;top:57.30%;height:6.49%}
+.b-rec{left:12.94%;width:74.71%;top:65.62%;height:6.16%}
+.b-wifi{left:12.94%;width:74.71%;top:73.51%;height:6.22%}
+.hide{display:none}
+.modal{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.8)}
+.modal[hidden]{display:none}
+.sheet{width:100%;max-width:340px;line-height:1.35;background:#14100b;color:#f4ead2;border:1px solid #b8882d;border-radius:20px;padding:22px;text-align:center;font:500 16px/1.35 "Helvetica Neue",Arial,sans-serif}
+.sheet h2{margin:0 0 14px;font:700 20px Georgia,serif;letter-spacing:.08em;color:#e2b04a;text-transform:uppercase}
+.sheet dl{margin:0 0 16px;text-align:left}
+.sheet dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#cdbf9f;margin-top:10px}
+.sheet dd{margin:2px 0 0;font:700 20px ui-monospace,Menlo,Consolas,monospace;word-break:break-all;color:#fff}
+.sheet button{width:100%;min-height:50px;border-radius:12px;font:inherit;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.sheet .cp{border:0;background:linear-gradient(180deg,#e9bd5c,#b8882d);color:#17110a}
+.sheet .cl{margin-top:10px;border:1px solid #b8882d;background:transparent;color:#f4ead2}
+.sheet small{display:block;margin-top:12px;color:#cdbf9f;font-size:13px}
 </style>
 </head>
 <body>
-<div class="wrap">
- <header class="brand"><small>Barberia</small><h1>Testa Felice</h1><i></i></header>
- <ul class="links">
-  <li><a class="main" href="https://play.google.com/store/apps/details?id=com.sibook.testafelice" target="_blank" rel="noopener">
-   <svg viewBox="0 0 24 24"><path d="M5 3.5v17L19.5 12z"/></svg>App</a></li>
-  <li><a href="https://www.tiktok.com/@testa_felice" target="_blank" rel="noopener">
-   <svg viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2 4.2 5 4.4"/></svg>TikTok</a></li>
-  <li><a href="https://www.instagram.com/testa_felice" target="_blank" rel="noopener">
-   <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Instagram</a></li>
-  <li><a href="https://share.google/hVSnVYdkS7X4Vsqi1" target="_blank" rel="noopener">
-   <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Sito</a></li>
-  <li id="liRec" hidden><a id="aRec" href="#" target="_blank" rel="noopener">
-   <svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg>Recensioni Google</a></li>
-  <li id="liWifi" hidden><button type="button" id="bWifi">
-   <svg viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19.5" r=".8"/></svg>Wi-Fi</button></li>
- </ul>
-</div>
+<main class="page">
+ <img src="pagina.jpg" width="850" height="1850" alt="Testa Felice, Wellness &amp; Identity">
+ <a class="hit b-app" href="https://play.google.com/store/apps/details?id=com.sibook.testafelice" target="_blank" rel="noopener" aria-label="App"></a>
+ <a class="hit b-sito" href="https://share.google/hVSnVYdkS7X4Vsqi1" target="_blank" rel="noopener" aria-label="Sito web"></a>
+ <a class="hit b-ig" href="https://www.instagram.com/testa_felice" target="_blank" rel="noopener" aria-label="Instagram"></a>
+ <a class="hit b-tt" href="https://www.tiktok.com/@testa_felice" target="_blank" rel="noopener" aria-label="TikTok"></a>
+ <a class="hit b-rec" href="https://search.google.com/local/writereview?placeid=ChIJCcZj-K-rOxMRgeWZHMnOHDY" target="_blank" rel="noopener" aria-label="Recensioni Google"></a>
+ <button class="hit b-wifi" type="button" id="bWifi" aria-label="Connettiti al Wi-Fi"></button>
+</main>
 <div class="modal" id="mWifi" hidden role="dialog" aria-modal="true" aria-labelledby="tWifi">
- <div class="sheet"><h2 id="tWifi">Wi-Fi</h2><p>Inquadra il codice con la fotocamera per collegarti.</p>
-  <img id="imgWifi" src="wifi-qr.png" alt="QR code del Wi-Fi"><button type="button" id="xWifi">Chiudi</button></div>
+ <div class="sheet"><h2 id="tWifi">Connettiti al Wi-Fi</h2>
+  <dl><dt>Rete</dt><dd id="vSsid"></dd><dt>Password</dt><dd id="vPw"></dd></dl>
+  <button type="button" class="cp" id="cpPw">Copia password</button>
+  <button type="button" class="cl" id="xWifi">Chiudi</button>
+  <small id="hint">Copia la password, apri Impostazioni Wi-Fi, scegli la rete e incolla.</small></div>
 </div>
 <script>
 (function(){
- var REVIEWS_URL = 'https://search.google.com/local/writereview?placeid=ChIJCcZj-K-rOxMRgeWZHMnOHDY';            // link recensioni Google
- var WIFI_QR = '';                // file del QR, es. 'wifi-qr.png'
- if (REVIEWS_URL) { document.getElementById('aRec').href = REVIEWS_URL; document.getElementById('liRec').hidden = false; }
- if (WIFI_QR) {
-  var m = document.getElementById('mWifi');
-  document.getElementById('imgWifi').src = WIFI_QR;
-  document.getElementById('liWifi').hidden = false;
-  document.getElementById('bWifi').onclick = function(){ m.hidden = false; };
-  document.getElementById('xWifi').onclick = function(){ m.hidden = true; };
-  m.onclick = function(e){ if (e.target === m) m.hidden = true; };
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') m.hidden = true; });
- }
+ var WIFI_SSID = '';
+ var WIFI_PASSWORD = '';
+ var $ = function(i){ return document.getElementById(i); };
+ var btn = $('bWifi'), m = $('mWifi');
+ if (!WIFI_SSID && !WIFI_PASSWORD) { btn.classList.add('hide'); return; }
+ $('vSsid').textContent = WIFI_SSID; $('vPw').textContent = WIFI_PASSWORD;
+ btn.onclick = function(){ m.hidden = false; };
+ $('xWifi').onclick = function(){ m.hidden = true; };
+ m.onclick = function(e){ if (e.target === m) m.hidden = true; };
+ document.addEventListener('keydown', function(e){ if (e.key === 'Escape') m.hidden = true; });
+ $('cpPw').onclick = function(){
+  var b = $('cpPw');
+  function ok(){ b.textContent = 'Copiata ✓'; setTimeout(function(){ b.textContent = 'Copia password'; }, 1800); }
+  try { navigator.clipboard.writeText(WIFI_PASSWORD).then(ok, fallback); } catch (e) { fallback(); }
+  function fallback(){
+   var t = document.createElement('textarea'); t.value = WIFI_PASSWORD; t.style.position='fixed'; t.style.opacity='0';
+   document.body.appendChild(t); t.select(); try { document.execCommand('copy'); ok(); } catch (e) {} document.body.removeChild(t);
+  }
+ };
 })();
 </script>
 </body>
